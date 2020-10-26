@@ -1,14 +1,20 @@
 Welcome to the MonitorKNXRF wiki!
 
-Notes on first run
-
+# Notes on first run
 * Install sd-daemon `sudo apt-get install libsystemd-dev`
 * Install wiring `sudo apt-get install wiringpi`
 * Enable SPI `sudo raspi-config nonint do_spi 0`
 
 
+## Config
+MQTT Topics
+/home/indoor/<sensorid>/temperature
+/home/indoor/<sensorid>/temperature-target
+/home/indoor/<sensorid>/battery
+/home/indoor/<sensorid>/rssi
 
-Sensors
+
+## Sensors
 | Room | Sensor Id | 
 | --- | --- | 
 | Extra 1 | 00740240E32B |

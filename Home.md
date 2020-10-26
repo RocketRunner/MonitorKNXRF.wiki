@@ -8,10 +8,10 @@ Welcome to the MonitorKNXRF wiki!
 
 ## Config
 MQTT Topics
-/home/indoor/<sensorid>/temperature
-/home/indoor/<sensorid>/temperature-target
-/home/indoor/<sensorid>/battery
-/home/indoor/<sensorid>/rssi
+* /home/indoor/<sensorid>/temperature
+* /home/indoor/<sensorid>/temperature-target
+* /home/indoor/<sensorid>/battery
+* /home/indoor/<sensorid>/rssi
 
 
 ## Sensors

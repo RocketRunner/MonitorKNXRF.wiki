@@ -4,7 +4,7 @@ Welcome to the MonitorKNXRF wiki!
 * Install sd-daemon `sudo apt-get install libsystemd-dev`
 * Install wiring `sudo apt-get install wiringpi`
 * Enable SPI `sudo raspi-config nonint do_spi 0`
-* Install mosquitto `sudo apt-get install libmosquitto0-dev`
+* Install mosquitto `sudo apt-get install libmosquittopp-dev`
 
 
 ## Config
